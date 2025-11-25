@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Getting to Know Me | Janelle Espiritu</title>
+  <style>
+    
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      background: linear-gradient(to bottom right, #111, #333);
+      color: #f5f5f5;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(135deg, #222, #444);
+      color: #fff;
+      text-align: center;
+      padding: 80px 20px 60px;
+      box-shadow: 0 6px 30px rgba(0,0,0,0.5);
+      border-bottom-left-radius: 80px;
+      border-bottom-right-radius: 80px;
+      position: relative;
+    }
+
+    header img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      margin-bottom: 20px;
+      object-fit: cover;
+      box-shadow: 0 0 30px rgba(255,255,255,0.2);
+      animation: float 3s ease-in-out infinite;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin: 0;
+      letter-spacing: 1px;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 8px;
+      opacity: 0.9;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 60px auto;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(15px);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 25px;
+      padding: 40px 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease-out;
+    }
+
+    section.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    h2 {
+      color: #fff;
+      border-left: 6px solid #fff;
+      padding-left: 10px;
+      margin-bottom: 20px;
+      font-size: 1.8rem;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+    }
+
+    p {
+      line-height: 1.7;
+      font-size: 1rem;
+      color: #ddd;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .skill-box {
+      background: #111;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 30px;
+      font-size: 0.95rem;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+      transition: all 0.3s ease;
+      cursor: default;
+    }
+
+    .skill-box:hover {
+      transform: translateY(-5px) scale(1.05);
+      background: #222;
+      box-shadow: 0 6px 20px rgba(255,255,255,0.2);
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      margin: 10px 0;
+      font-size: 1rem;
+      color: #ccc;
+    }
+
+    a {
+      color: #fff;
+      font-weight: 600;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    a:hover {
+      text-decoration: underline;
+      color: #bbb;
+    }
+
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 25px;
+      font-size: 0.95rem;
+      margin-top: 60px;
+      border-top-left-radius: 40px;
+      border-top-right-radius: 40px;
+      box-shadow: 0 -4px 20px rgba(0,0,0,0.4);
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease-out;
+    }
+
+    footer.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    /* --- Responsive Design --- */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      .skills {
+        justify-content: center;
+      }
+      section {
+        margin: 40px 15px;
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- Profile Photo -->
+    <img src="4c06f9bb-36b7-426c-bc6c-cd3ff43d7ae5.jpg" alt="Janelle Espiritu">
+    <h1>Getting to Know Me</h1>
+    <p>Janelle Espiritu | First-Year BSIT Student | Major In Cisco Networking</p>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hi everyone! I'm <strong>Janelle R. Espiritu</strong>, a first-year BSIT student who loves socializing and using technology. I’m fascinated by Cisco networks and cybersecurity, intrigued by how networks maintain connections and how cybersecurity keeps them safe.
+    </p>
+    <p>
+      I enjoy problem-solving and understanding how things operate behind the scenes. I take things step by step, ask questions, and celebrate progress along the way.
+    </p>
+    <p>
+      Outside of university, I love interacting with others who share the same passion for technology. Collaboration and continuous learning are key to success in this evolving field. This site represents my journey as a tech enthusiast.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills & Knowledge</h2>
+    <p>
+      During my first year in BSIT, I’ve developed both technical and soft skills that help me grow as a learner and future professional.
+    </p>
+    <div class="skills">
+      <div class="skill-box">Python Basics</div>
+      <div class="skill-box">Networking Basics</div>
+      <div class="skill-box">Cybersecurity Awareness</div>
+      <div class="skill-box">Microsoft Office</div>
+      <div class="skill-box">Teamwork</div>
+      <div class="skill-box">Communication</div>
+      <div class="skill-box">Problem Solving</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact / Links</h2>
+    <p>Let’s stay connected! Feel free to reach out through the links below:</p>
+    <ul>
+      <li>Email: <a href="mailto:wiggleespiritu@gmail.com">wiggleespiritu@gmail.com</a></li>
+      <li>Facebook: <a href="https://facebook.com/janelleespiritu" target="_blank">facebook.com/Janelle Reyes</a></li>
+      <li>Message: I’m eager to continue growing, learning, and connecting with people who share my interests. Let’s build not just processes but also self-assurance and purpose!</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2025 Janelle Espiritu | Designed with using HTML & CSS</p>
+  </footer>
+
+  <script>
+    const sections = document.querySelectorAll("section, footer");
+    function revealSections() {
+      const triggerBottom = window.innerHeight * 0.85;
+      sections.forEach(section => {
+        const sectionTop = section.getBoundingClientRect().top;
+        if (sectionTop < triggerBottom) {
+          section.classList.add("show");
+        }
+      });
+    }
+    window.addEventListener("scroll", revealSections);
+    window.addEventListener("load", revealSections);
+  </script>
+
+</body>
+</html> 
